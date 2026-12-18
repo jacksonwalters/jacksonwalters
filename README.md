@@ -1,5 +1,3 @@
-# Jackson Walters
-
 Software developer with a PhD in mathematics. [Selected work and talks](https://jacksonwalters.com/code/).
 
 ## Cryptography
