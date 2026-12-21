@@ -12,3 +12,9 @@ Two merged contributions implementing discrete Fourier transforms for symmetric 
 
 - [Modular DFT](https://github.com/sagemath/sage/pull/37757)
 - [Unitary DFT](https://github.com/sagemath/sage/pull/38455)
+
+## Web apps
+
+Virtual keyboard that uses mathematical objects for visualizations.
+
+- [Primeboard](https://primeboard.jacksonwalters.com)
