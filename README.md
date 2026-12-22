@@ -1,4 +1,4 @@
-Software developer with a PhD in mathematics. [Selected work and talks](https://jacksonwalters.com/code/).
+Software developer with a PhD in mathematics. [Cryptography](https://jacksonwalters.com/work/).
 
 ## Cryptography
 
