@@ -6,13 +6,6 @@ Software developer with a PhD in mathematics. [Cryptography](https://jacksonwalt
 - [Cryptography Basics](https://github.com/jacksonwalters/cryptography-basics) — Python notebooks on elliptic-curve cryptography, lattice-based cryptography, and FIPS standards.
 - [Shor’s algorithm](https://github.com/jacksonwalters/shors-algorithm) — An implementation in Qiskit.
 
-## SageMath contributions
-
-Two merged contributions implementing discrete Fourier transforms for symmetric group algebras.
-
-- [Modular DFT](https://github.com/sagemath/sage/pull/37757)
-- [Unitary DFT](https://github.com/sagemath/sage/pull/38455)
-
 ## Web apps
 
 Virtual keyboard that uses mathematical objects for visualizations.
