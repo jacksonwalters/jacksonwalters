@@ -1,5 +1,3 @@
-Software developer with a PhD in mathematics.
-
 ## Cryptography
 
 - [jacksonwlaters.com/cryptography](https://jacksonwalters.com/cryptography/) - Selected expository work and educational implementations of various cryptography standards.
