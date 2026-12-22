@@ -1,4 +1,4 @@
-Software developer with a PhD in mathematics, emphasis on cryptography.
+Software developer with a PhD in mathematics.
 
 ## Cryptography
 
