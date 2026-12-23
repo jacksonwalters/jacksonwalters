@@ -6,6 +6,6 @@
 
 ## Web apps
 
-Virtual keyboard that uses mathematical objects for visualizations.
-
-- [Primeboard](https://primeboard.jacksonwalters.com)
+- [Primeboard](https://primeboard.jacksonwalters.com) - Virtual keyboard that uses math objects for visualizations and frequency mappings for eigenmodes.
+- [Semantic Drift](https://semanticdrift.jacksonwalters.com) - Word game exploring vector embeddings via graph traversal.
+- [GenreMap](https://genremap.jacksonwalters.com) - Map a Spotify playlist to its corresponding network of genres.
